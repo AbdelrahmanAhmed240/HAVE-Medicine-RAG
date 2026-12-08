@@ -1,0 +1,275 @@
+[
+  {
+    "id": "semantic_01",
+    "query_type": "semantic",
+    "query": "My head has been hurting since I woke up. What medicines in the catalog are related to this?",
+    "expected_medicines": [
+      "Panadol Advance 500 mg",
+      "Ibuprofen-EVA Pharma 400 mg"
+    ]
+  },
+  {
+    "id": "semantic_02",
+    "query_type": "semantic",
+    "query": "Every time I eat, I get an uncomfortable burning feeling in my chest and stomach.",
+    "expected_medicines": [
+      "Maalox Stomach Pain Sachets",
+      "Nerhafluks 20 mg",
+      "Novapantolix 20 mg",
+      "Omez 20 mg"
+    ]
+  },
+  {
+    "id": "semantic_03",
+    "query_type": "semantic",
+    "query": "My belly feels swollen and full of air, and I keep passing gas.",
+    "expected_medicines": [
+      "Flaticon 62.5 mg",
+      "Alverinspasm",
+      "Maalox Plus"
+    ]
+  },
+  {
+    "id": "semantic_04",
+    "query_type": "semantic",
+    "query": "My nose keeps running and I cannot stop sneezing.",
+    "expected_medicines": [
+      "Claritine 10 mg",
+      "Zyrtec 10 mg",
+      "Allerfen 120 mg"
+    ]
+  },
+  {
+    "id": "semantic_05",
+    "query_type": "semantic",
+    "query": "I feel sharp cramps in my stomach that come and go.",
+    "expected_medicines": [
+      "Buscopan 10 mg",
+      "Alverinspasm",
+      "Mebefac 200 mg"
+    ]
+  },
+  {
+    "id": "semantic_06",
+    "query_type": "semantic",
+    "query": "I have loose bowel movements and keep needing to use the bathroom.",
+    "expected_medicines": [
+      "Rasecasec 100 mg"
+    ]
+  },
+  {
+    "id": "semantic_07",
+    "query_type": "semantic",
+    "query": "I have not been able to pass stool normally and my bowel movements are difficult.",
+    "expected_medicines": [
+      "Minalax",
+      "Eucarbon"
+    ]
+  },
+  {
+    "id": "semantic_08",
+    "query_type": "semantic",
+    "query": "I feel sick and dizzy whenever I travel in a car or bus.",
+    "expected_medicines": [
+      "Navoproxin Plus"
+    ]
+  },
+  {
+    "id": "semantic_09",
+    "query_type": "semantic",
+    "query": "I have a cough with mucus that is difficult to clear.",
+    "expected_medicines": [
+      "G.C. Mol",
+      "Stopadol Cold & Flu",
+      "Bromhexine Hydrochloride-Amriya 8 mg",
+      "Fluimucil 600 mg"
+    ]
+  },
+  {
+    "id": "semantic_10",
+    "query_type": "semantic",
+    "query": "I have a fever and body aches and I feel unwell.",
+    "expected_medicines": [
+      "Panadol Advance 500 mg",
+      "Ibuprofen-EVA Pharma 400 mg",
+      "Stopadol Cold & Flu",
+      "G.C. Mol"
+    ]
+  },
+  {
+    "id": "lexical_01",
+    "query_type": "lexical",
+    "query": "Which medicines contain paracetamol?",
+    "expected_medicines": [
+      "Panadol Advance 500 mg",
+      "Stopadol Cold & Flu",
+      "G.C. Mol"
+    ]
+  },
+  {
+    "id": "lexical_02",
+    "query_type": "lexical",
+    "query": "Find products containing ibuprofen.",
+    "expected_medicines": [
+      "Ibuprofen-EVA Pharma 400 mg"
+    ]
+  },
+  {
+    "id": "lexical_03",
+    "query_type": "lexical",
+    "query": "Tell me about loratadine 10 mg medicines.",
+    "expected_medicines": [
+      "Claritine 10 mg"
+    ]
+  },
+  {
+    "id": "lexical_04",
+    "query_type": "lexical",
+    "query": "What is Buscopan 10 mg and what is its active ingredient?",
+    "expected_medicines": [
+      "Buscopan 10 mg"
+    ]
+  },
+  {
+    "id": "lexical_05",
+    "query_type": "lexical",
+    "query": "Search for medicines containing simethicone.",
+    "expected_medicines": [
+      "Maalox Plus",
+      "Alverinspasm",
+      "Flaticon 62.5 mg"
+    ]
+  },
+  {
+    "id": "lexical_06",
+    "query_type": "lexical",
+    "query": "Find products with famotidine as their active ingredient.",
+    "expected_medicines": [
+      "Nerhafluks 20 mg"
+    ]
+  },
+  {
+    "id": "lexical_07",
+    "query_type": "lexical",
+    "query": "Which medicine contains omeprazole 20 mg?",
+    "expected_medicines": [
+      "Omez 20 mg"
+    ]
+  },
+  {
+    "id": "lexical_08",
+    "query_type": "lexical",
+    "query": "Find the medicine containing racecadotril 100 mg.",
+    "expected_medicines": [
+      "Rasecasec 100 mg"
+    ]
+  },
+  {
+    "id": "lexical_09",
+    "query_type": "lexical",
+    "query": "What are the details of cetirizine dihydrochloride 10 mg?",
+    "expected_medicines": [
+      "Zyrtec 10 mg"
+    ]
+  },
+  {
+    "id": "lexical_10",
+    "query_type": "lexical",
+    "query": "Find medicines containing aluminum hydroxide and magnesium hydroxide.",
+    "expected_medicines": [
+      "Maalox Stomach Pain Sachets",
+      "Maalox Plus"
+    ]
+  },
+  {
+    "id": "hybrid_01",
+    "query_type": "hybrid",
+    "query": "I have a headache and fever. Which products contain paracetamol?",
+    "expected_medicines": [
+      "Panadol Advance 500 mg",
+      "Stopadol Cold & Flu",
+      "G.C. Mol"
+    ]
+  },
+  {
+    "id": "hybrid_02",
+    "query_type": "hybrid",
+    "query": "My stomach burns after meals. Are there products containing famotidine, pantoprazole or omeprazole?",
+    "expected_medicines": [
+      "Nerhafluks 20 mg",
+      "Novapantolix 20 mg",
+      "Omez 20 mg"
+    ]
+  },
+  {
+    "id": "hybrid_03",
+    "query_type": "hybrid",
+    "query": "I have bloating and trapped gas. Which products contain simethicone?",
+    "expected_medicines": [
+      "Flaticon 62.5 mg",
+      "Alverinspasm",
+      "Maalox Plus"
+    ]
+  },
+  {
+    "id": "hybrid_04",
+    "query_type": "hybrid",
+    "query": "I keep sneezing and have itchy, watery eyes. Which antihistamines are available?",
+    "expected_medicines": [
+      "Claritine 10 mg",
+      "Zyrtec 10 mg",
+      "Allerfen 120 mg"
+    ]
+  },
+  {
+    "id": "hybrid_05",
+    "query_type": "hybrid",
+    "query": "I have abdominal spasms and cramping. Which products contain mebeverine or hyoscine-N-butylbromide?",
+    "expected_medicines": [
+      "Mebefac 200 mg",
+      "Buscopan 10 mg"
+    ]
+  },
+  {
+    "id": "hybrid_06",
+    "query_type": "hybrid",
+    "query": "I have diarrhea. Is there a product containing racecadotril?",
+    "expected_medicines": [
+      "Rasecasec 100 mg"
+    ]
+  },
+  {
+    "id": "hybrid_07",
+    "query_type": "hybrid",
+    "query": "I am constipated and having difficulty passing stool. What products are listed as laxatives?",
+    "expected_medicines": [
+      "Minalax",
+      "Eucarbon"
+    ]
+  },
+  {
+    "id": "hybrid_08",
+    "query_type": "hybrid",
+    "query": "I feel nauseated and dizzy during road trips. Is there a medicine containing meclizine?",
+    "expected_medicines": [
+      "Navoproxin Plus"
+    ]
+  },
+  {
+    "id": "hybrid_09",
+    "query_type": "hybrid",
+    "query": "I have a productive cough and mucus. Which products contain guaifenesin?",
+    "expected_medicines": [
+      "G.C. Mol",
+      "Stopadol Cold & Flu"
+    ]
+  },
+  {
+    "id": "hybrid_10",
+    "query_type": "hybrid",
+    "query": "I have muscle pain and a headache. Which products contain ibuprofen?",
+    "expected_medicines": [
+      "Ibuprofen-EVA Pharma 400 mg"
+    ]
+  }
+]

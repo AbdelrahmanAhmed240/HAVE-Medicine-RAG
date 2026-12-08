@@ -7,7 +7,6 @@ MEDICINES_FILE = BASE_DIR / "data" / "medicines" / "medicines.md"
 def chunk_medicines(file_path=MEDICINES_FILE):
     content = Path(file_path).read_text(encoding="utf-8")
 
-    # Split Markdown by medicine headings: ## 1. , ## 2. , etc.
     entries = re.split(r"(?m)^## \d+\.\s+", content)[1:]
 
     chunks = []
@@ -31,7 +30,11 @@ def chunk_medicines(file_path=MEDICINES_FILE):
                 "active_ingredients": fields.get("Active ingredient(s)", ""),
                 "strength": fields.get("Strength", ""),
                 "dosage_form": fields.get("Dosage form", ""),
-                "category": fields.get("Main use/category", ""),
+                "primary_use": fields.get(
+                    "Primary use/category",
+                    fields.get("Main use/category", "")
+                ),
+                "symptom_categories": fields.get("Symptom categories", ""),
                 "search_keywords": fields.get("Search keywords", ""),
             },
         }
@@ -46,4 +49,8 @@ if __name__ == "__main__":
     print(f"Total chunks: {len(chunks)}")
 
     for chunk in chunks:
-        print("-", chunk["metadata"]["medicine_name"])
+        metadata = chunk["metadata"]
+
+        print(f"\n{metadata['medicine_name']}")
+        print(f"Primary use: {metadata['primary_use']}")
+        print(f"Symptoms: {metadata['symptom_categories']}")

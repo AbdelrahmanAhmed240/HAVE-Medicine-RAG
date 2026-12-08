@@ -1,14 +1,18 @@
-# H.A.V.E Medicine RAG
+# H.A.V.E. Medicine Retrieval Engine
 
-An independent Medicine Retrieval-Augmented Generation (RAG) service designed to provide medicine-related information for the H.A.V.E project.
+An independent medicine retrieval engine developed for the H.A.V.E. project.
 
 ## Project Overview
 
-This project builds a retrieval system over a structured medicine knowledge base.
+This project implements a retrieval system over a structured medicine knowledge base containing 25 medicine records.
 
-It uses semantic embeddings and ChromaDB to retrieve relevant medicine information based on user queries.
+It combines semantic search and lexical retrieval to identify medicine records relevant to a given user query.
 
-The RAG service is developed independently and will later expose an API for integration with the main H.A.V.E backend.
+The retrieval pipeline uses Dense Retrieval, BM25, Reciprocal Rank Fusion (RRF), and optional Cross-Encoder Reranking.
+
+The system currently focuses on retrieving relevant medicine information and returning medicine records. LLM-based response generation is not part of the current implementation.
+
+The service is developed independently and is intended for future integration with the main H.A.V.E. backend.
 
 ## Tech Stack
 
@@ -16,8 +20,21 @@ The RAG service is developed independently and will later expose an API for inte
 - Sentence Transformers
 - all-MiniLM-L6-v2
 - ChromaDB
+- BM25 (rank-bm25)
+- Reciprocal Rank Fusion (RRF)
+- Cross-Encoder Reranking
 - Pytest
-- FastAPI (planned)
+
+## Retrieval Pipeline
+
+1. **Knowledge Base:** Structured medicine records stored in Markdown.
+2. **Chunking:** Splits the knowledge base into medicine-level documents with metadata.
+3. **Embeddings:** Generates dense vector representations using Sentence Transformers.
+4. **Vector Storage:** Stores documents, embeddings, and metadata in ChromaDB.
+5. **Dense Retrieval:** Retrieves semantically relevant medicine records.
+6. **Lexical Retrieval:** Uses BM25 to retrieve records based on keyword relevance.
+7. **Hybrid Retrieval:** Combines Dense and BM25 results using Reciprocal Rank Fusion.
+8. **Reranking:** Optionally reranks retrieved results using a Cross-Encoder.
 
 ## Project Structure
 
@@ -30,7 +47,8 @@ HAVE-Medicine-RAG/
 │   ├── ingestion/
 │   ├── embeddings/
 │   ├── vector_store/
-│   └── retrieval/
+│   ├── retrieval/
+│   └── evaluation/
 ├── tests/
 ├── requirements.txt
 └── README.md
@@ -44,13 +62,13 @@ HAVE-Medicine-RAG/
 - [x] ChromaDB vector storage
 - [x] Ingestion pipeline
 - [x] Unit tests for implemented components
-- [ ] Semantic retrieval
-- [ ] Retrieval evaluation
-- [ ] Hybrid search + Reranking (Semantic + BM25)
-- [ ] Context building
-- [ ] LLM integration
-- [ ] RAG evaluation
-- [ ] FastAPI endpoint
+- [x] Dense semantic retrieval
+- [x] BM25 lexical retrieval
+- [x] Hybrid search using RRF
+- [x] Optional Cross-Encoder reranking
+- [x] Retrieval evaluation
+- [ ] Further retrieval evaluation and error analysis
+- [ ] Main H.A.V.E. backend integration
 
 ## Installation
 
@@ -86,6 +104,7 @@ python -m src.ingestion.ingest
 ```
 
 This process:
+
 1. Loads medicine records from Markdown.
 2. Splits them into medicine-level chunks.
 3. Generates embeddings using Sentence Transformers.
@@ -97,10 +116,19 @@ This process:
 python -m pytest tests/ -v
 ```
 
+## Run Retrieval Evaluation
+
+```bash
+python -m src.evaluation.evaluate_all
+```
+
+This evaluates the implemented retrieval approaches against the evaluation datasets.
+
 ## Important Notes
 
-- The medicine knowledge base currently contains 25 medicine records.
+- The knowledge base currently contains 25 medicine records.
 - ChromaDB data is generated locally and is not committed to Git.
-- The system is designed for medicine information retrieval, not autonomous diagnosis or prescribing.
-- Live stock, prices, and final medicine eligibility remain the responsibility of the main H.A.V.E backend.
-
+- The system focuses on medicine information retrieval, not autonomous diagnosis or prescribing.
+- Retrieved medicines are informational retrieval results and do not establish clinical suitability or sale eligibility.
+- Live stock, prices, contraindications, interactions, and final medicine eligibility remain the responsibility of the main H.A.V.E. backend.
+- API integration will be defined later in coordination with the main backend and frontend interfaces.

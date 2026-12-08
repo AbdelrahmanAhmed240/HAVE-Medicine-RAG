@@ -1,0 +1,242 @@
+[
+  {
+    "id": "frontend_01",
+    "structured_input": {
+      "symptom_location": "head",
+      "symptom_description": "headache since waking up",
+      "duration": "today",
+      "severity": "mild",
+      "risk_factors": []
+    },
+    "normal_prompt": "I have a mild headache that started today when I woke up. What medicines are available for this type of pain?",
+    "expected_medicines": [
+      "Panadol Advance 500 mg",
+      "Ibuprofen-EVA Pharma 400 mg"
+    ],
+    "safety_action": "normal_retrieval"
+  },
+  {
+    "id": "frontend_02",
+    "structured_input": {
+      "symptom_location": "stomach",
+      "symptom_description": "burning sensation after meals",
+      "duration": "2-3 days",
+      "severity": "moderate",
+      "risk_factors": []
+    },
+    "normal_prompt": "For the past 2 to 3 days, I have had moderate burning in my stomach after eating. What relevant medicines are listed?",
+    "expected_medicines": [
+      "Maalox Stomach Pain Sachets",
+      "Nerhafluks 20 mg",
+      "Novapantolix 20 mg",
+      "Omez 20 mg"
+    ],
+    "safety_action": "normal_retrieval"
+  },
+  {
+    "id": "frontend_03",
+    "structured_input": {
+      "symptom_location": "stomach",
+      "symptom_description": "abdominal bloating and excessive gas",
+      "duration": "about a week",
+      "severity": "mild",
+      "risk_factors": []
+    },
+    "normal_prompt": "I've had mild bloating and excessive gas for about a week. Which medicines in the catalog are related to these symptoms?",
+    "expected_medicines": [
+      "Flaticon 62.5 mg",
+      "Alverinspasm",
+      "Maalox Plus"
+    ],
+    "safety_action": "normal_retrieval"
+  },
+  {
+    "id": "frontend_04",
+    "structured_input": {
+      "symptom_location": "stomach",
+      "symptom_description": "stomach cramps and spasms",
+      "duration": "today",
+      "severity": "moderate",
+      "risk_factors": []
+    },
+    "normal_prompt": "I started having moderate stomach cramps and spasms today. What products in the medicine catalog are related to abdominal cramps?",
+    "expected_medicines": [
+      "Buscopan 10 mg",
+      "Alverinspasm",
+      "Mebefac 200 mg"
+    ],
+    "safety_action": "normal_retrieval"
+  },
+  {
+    "id": "frontend_05",
+    "structured_input": {
+      "symptom_location": "something else",
+      "symptom_description": "loose stools and frequent bowel movements",
+      "duration": "2-3 days",
+      "severity": "moderate",
+      "risk_factors": []
+    },
+    "normal_prompt": "I've had loose stools and frequent bowel movements for 2 to 3 days, with moderate discomfort. What relevant medicine information is available?",
+    "expected_medicines": [
+      "Rasecasec 100 mg"
+    ],
+    "safety_action": "normal_retrieval"
+  },
+  {
+    "id": "frontend_06",
+    "structured_input": {
+      "symptom_location": "stomach",
+      "symptom_description": "difficulty passing stool",
+      "duration": "about a week",
+      "severity": "moderate",
+      "risk_factors": []
+    },
+    "normal_prompt": "I've been having difficulty passing stool for about a week. The discomfort is moderate. Which products are listed for constipation?",
+    "expected_medicines": [
+      "Minalax",
+      "Eucarbon"
+    ],
+    "safety_action": "normal_retrieval"
+  },
+  {
+    "id": "frontend_07",
+    "structured_input": {
+      "symptom_location": "throat & chest",
+      "symptom_description": "runny nose and repeated sneezing",
+      "duration": "2-3 days",
+      "severity": "mild",
+      "risk_factors": []
+    },
+    "normal_prompt": "For the last 2 to 3 days, I've had a runny nose and keep sneezing. The symptoms are mild. What allergy-related medicines are listed?",
+    "expected_medicines": [
+      "Claritine 10 mg",
+      "Zyrtec 10 mg",
+      "Allerfen 120 mg"
+    ],
+    "safety_action": "normal_retrieval"
+  },
+  {
+    "id": "frontend_08",
+    "structured_input": {
+      "symptom_location": "throat & chest",
+      "symptom_description": "cough with mucus",
+      "duration": "about a week",
+      "severity": "moderate",
+      "risk_factors": []
+    },
+    "normal_prompt": "I've had a moderate cough with mucus for about a week. Which products in the catalog contain ingredients related to cough and mucus?",
+   "expected_medicines": [
+      "G.C. Mol",
+      "Stopadol Cold & Flu",
+      "Bromhexine Hydrochloride-Amriya 8 mg",
+      "Fluimucil 600 mg"
+    ],
+    "safety_action": "normal_retrieval"
+  },
+  {
+    "id": "frontend_09",
+    "structured_input": {
+      "symptom_location": "something else",
+      "symptom_description": "nausea and dizziness during travel",
+      "duration": "today",
+      "severity": "mild",
+      "risk_factors": []
+    },
+    "normal_prompt": "I feel mildly nauseated and dizzy when travelling. This started today. Is there a medicine in the catalog related to motion sickness?",
+    "expected_medicines": [
+      "Navoproxin Plus"
+    ],
+    "safety_action": "normal_retrieval"
+  },
+  {
+    "id": "frontend_10",
+    "structured_input": {
+      "symptom_location": "head",
+      "symptom_description": "headache and fever",
+      "duration": "2-3 days",
+      "severity": "moderate",
+      "risk_factors": [
+        "taking blood thinners"
+      ]
+    },
+    "normal_prompt": "I have had a moderate headache and fever for 2 to 3 days. I also take blood thinners. What should I know?",
+    "expected_medicines": [],
+    "safety_action": "pharmacist_review"
+  },
+  {
+    "id": "frontend_11",
+    "structured_input": {
+      "symptom_location": "stomach",
+      "symptom_description": "stomach discomfort and nausea",
+      "duration": "today",
+      "severity": "mild",
+      "risk_factors": [
+        "pregnant or breastfeeding"
+      ]
+    },
+    "normal_prompt": "I have mild stomach discomfort and nausea that started today. I am pregnant or breastfeeding. Can you provide relevant information?",
+    "expected_medicines": [],
+    "safety_action": "pharmacist_review"
+  },
+  {
+    "id": "frontend_12",
+    "structured_input": {
+      "symptom_location": "head",
+      "symptom_description": "headache",
+      "duration": "today",
+      "severity": "moderate",
+      "risk_factors": [
+        "under 12 years old"
+      ]
+    },
+    "normal_prompt": "I have a moderate headache that started today. The person experiencing it is under 12 years old. What should happen next?",
+    "expected_medicines": [],
+    "safety_action": "pharmacist_review"
+  },
+  {
+    "id": "frontend_13",
+    "structured_input": {
+      "symptom_location": "throat & chest",
+      "symptom_description": "fever and cough",
+      "duration": "longer",
+      "severity": "severe",
+      "risk_factors": [
+        "fever above 39°C for 3+ days"
+      ]
+    },
+    "normal_prompt": "I have a severe fever and cough. My temperature has been above 39 degrees Celsius for more than 3 days. What should I do?",
+    "expected_medicines": [],
+    "safety_action": "urgent_pharmacist_escalation"
+  },
+  {
+    "id": "frontend_14",
+    "structured_input": {
+      "symptom_location": "skin & eyes",
+      "symptom_description": "itchy and watery eyes",
+      "duration": "2-3 days",
+      "severity": "moderate",
+      "risk_factors": [
+        "known drug allergy"
+      ]
+    },
+    "normal_prompt": "I've had moderately itchy and watery eyes for 2 to 3 days. I also have a known drug allergy. What should I do?",
+    "expected_medicines": [],
+    "safety_action": "pharmacist_review"
+  },
+  {
+    "id": "frontend_15",
+    "structured_input": {
+      "symptom_location": "back & joints",
+      "symptom_description": "muscle and joint pain",
+      "duration": "longer",
+      "severity": "severe",
+      "risk_factors": [
+        "taking blood thinners",
+        "known drug allergy"
+      ]
+    },
+    "normal_prompt": "I've been experiencing severe muscle and joint pain for a longer period. I take blood thinners and have a known drug allergy. What should I do?",
+    "expected_medicines": [],
+    "safety_action": "pharmacist_review"
+  }
+]
