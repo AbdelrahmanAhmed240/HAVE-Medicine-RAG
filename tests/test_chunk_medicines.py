@@ -11,4 +11,5 @@ def test_chunk_metadata():
 
     assert metadata["medicine_name"]
     assert metadata["active_ingredients"]
-    assert metadata["category"]
+    assert metadata["primary_use"]
+    assert metadata["symptom_categories"]
